@@ -1,0 +1,73 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments (البيئات الافتراضية)
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables & Secrets (ملفات الأسرار - أهم سطر أمني)
+.env
+*.env
+.env.*
+!.env.example
+
+# Database & Sensitive Data (قواعد البيانات والنسخ الاحتياطية)
+*.sqlite3
+db.sqlite3
+db.sqlite3-journal
+appointments_backup.json
+*.db
+
+# Django specific
+*.log
+local_settings.py
+media/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# IDEs & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.pid
+tempCodeRunnerFile.py
